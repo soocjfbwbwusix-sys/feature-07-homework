@@ -1,0 +1,341 @@
+<script src="homework-8.js"></script>
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Gallery — Каталог автомобилей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#" class="logo">
+                AUTO<span>GALLERY</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О нас</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <a href="#catalog" class="header-button">
+                Выбрать авто
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="hero-label">
+                        ПРЕМИАЛЬНЫЙ АВТОМОБИЛЬНЫЙ КАТАЛОГ
+                    </p>
+
+                    <h1>
+                        НАЙДИ СВОЙ<br>
+                        <span>ИДЕАЛЬНЫЙ АВТОМОБИЛЬ</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Открой для себя мир мощности, комфорта
+                        и автомобильного совершенства.
+                    </p>
+
+                    <a href="#catalog" class="main-button">
+                        СМОТРЕТЬ КАТАЛОГ
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <span>BMW</span>
+                    <span>MERСEDES</span>
+                    <span>PORSCHE</span>
+                    <span>AUDI</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="catalog" id="catalog">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="section-label">НАШ ВЫБОР</p>
+                        <h2>ПОПУЛЯРНЫЕ АВТОМОБИЛИ</h2>
+                    </div>
+
+                    <p class="section-description">
+                        Подбери автомобиль под свой стиль.
+                    </p>
+                </div>
+
+
+                <!-- ПОИСК И ФИЛЬТРЫ -->
+                <div class="catalog-controls">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Поиск автомобиля..."
+                    >
+
+                    <div class="filters">
+                        <button class="filter-btn active" data-brand="all">
+                            Все
+                        </button>
+
+                        <button class="filter-btn" data-brand="BMW">
+                            BMW
+                        </button>
+
+                        <button class="filter-btn" data-brand="Mercedes">
+                            Mercedes
+                        </button>
+
+                        <button class="filter-btn" data-brand="Porsche">
+                            Porsche
+                        </button>
+
+                        <button class="filter-btn" data-brand="Audi">
+                            Audi
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- КАРТОЧКИ -->
+                <div class="cars" id="carsContainer">
+
+                    <article class="car-card" data-brand="BMW">
+                        <div class="car-image">
+                            <img
+                                src="images/photo3.jpg"
+                                alt="BMW M5"
+                            >
+                            <span class="car-tag">SPORT</span>
+                        </div>
+
+                        <div class="car-info">
+                            <p class="car-brand">BMW</p>
+                            <h3>M5 Competition</h3>
+
+                            <div class="car-details">
+                                <span>2023 год</span>
+                                <span>4.4 л</span>
+                                <span>625 л.с.</span>
+                            </div>
+
+                            <div class="car-bottom">
+                                <span class="car-price">12 500 000 ₽</span>
+                                <a href="#contacts" class="car-button">Подробнее →</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="car-card" data-brand="Mercedes">
+                        <div class="car-image">
+                            <img
+                                <img src="images/photo.jpg"
+                                alt="Mercedes-Benz"
+                            >
+                            <span class="car-tag">PREMIUM</span>
+                        </div>
+
+                        <div class="car-info">
+                            <p class="car-brand">MERCEDES-BENZ</p>
+                            <h3>AMG GT</h3>
+
+                            <div class="car-details">
+                                <span>2024 год</span>
+                                <span>4.0 л</span>
+                                <span>666 л.с.</span>
+                            </div>
+
+                            <div class="car-bottom">
+                                <span class="car-price">18 900 000 ₽</span>
+                                <a href="#contacts" class="car-button">Подробнее →</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="car-card" data-brand="Porsche">
+                        <div class="car-image">
+                            <img
+                                <img src="images/photo2.jpg"
+                                alt="Porsche 911"
+                            >
+                            <span class="car-tag">SPORT</span>
+                        </div>
+
+                        <div class="car-info">
+                            <p class="car-brand">Rolls-Royce</p>
+                            <h3>Rolls-Royce Cullinan</h3>
+
+                            <div class="car-details">
+                                <span>2024 год</span>
+                                <span>6.7 л</span>
+                                <span>571 л.с.</span>
+                            </div>
+
+                            <div class="car-bottom">
+                                <span class="car-price">16 700 000 ₽</span>
+                                <a href="#contacts" class="car-button">Подробнее →</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="car-card" data-brand="Audi">
+                        <div class="car-image">
+                            <img
+                                src="images/photo5.jpg" 
+                                alt="Audi RS7"
+                            >
+                            <span class="car-tag">PREMIUM</span>
+                        </div>
+
+                        <div class="car-info">
+                            <p class="car-brand">AUDI</p>
+                            <h3>RS7 Sportback</h3>
+
+                            <div class="car-details">
+                                <span>2023 год</span>
+                                <span>4.0 л</span>
+                                <span>600 л.с.</span>
+                            </div>
+
+                            <div class="car-bottom">
+                                <span class="car-price">14 800 000 ₽</span>
+                                <a href="#contacts" class="car-button">Подробнее →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="empty-message" id="emptyMessage">
+                    Автомобили не найдены.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- О НАС -->
+        <section class="about" id="about">
+            <div class="container about-content">
+
+                <div>
+                    <p class="section-label">AUTO GALLERY</p>
+                    <h2>БОЛЬШЕ, ЧЕМ ПРОСТО АВТОМОБИЛИ</h2>
+                </div>
+
+                <p>
+                    Мы собрали коллекцию автомобилей известных мировых
+                    брендов. Здесь встречаются стиль, технологии,
+                    комфорт и характер.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- КОНТАКТЫ -->
+        <section class="contacts" id="contacts">
+            <div class="container">
+                <p class="section-label">СВЯЖИТЕСЬ С НАМИ</p>
+                <h2>ЕСТЬ ВОПРОСЫ?</h2>
+                <p>Напишите нам, чтобы узнать больше об автомобилях.</p>
+
+                <a href="mailto:info@autogallery.ru" class="main-button">
+                    НАПИСАТЬ НАМ →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">
+                AUTO<span>GALLERY</span>
+            </a>
+
+            <p>© 2026 AUTO GALLERY. Все права защищены.</p>
+        </div>
+    </footer>
+
+
+    <!-- ПОИСК И ФИЛЬТРАЦИЯ -->
+    <script>
+        const searchInput = document.getElementById("searchInput");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const carCards = document.querySelectorAll(".car-card");
+        const emptyMessage = document.getElementById("emptyMessage");
+
+        let selectedBrand = "all";
+
+        function filterCars() {
+            const searchText = searchInput.value.toLowerCase();
+            let visibleCount = 0;
+
+            carCards.forEach((card) => {
+                const brand = card.dataset.brand;
+                const text = card.textContent.toLowerCase();
+
+                const matchesBrand =
+                    selectedBrand === "all" || brand === selectedBrand;
+
+                const matchesSearch = text.includes(searchText);
+
+                if (matchesBrand && matchesSearch) {
+                    card.style.display = "block";
+                    visibleCount++;
+                } else {
+                    card.style.display = "none";
+                }
+            });
+
+            emptyMessage.style.display =
+                visibleCount === 0 ? "block" : "none";
+        }
+
+        searchInput.addEventListener("input", filterCars);
+
+        filterButtons.forEach((button) => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach((btn) => {
+                    btn.classList.remove("active");
+                });
+
+                button.classList.add("active");
+                selectedBrand = button.dataset.brand;
+
+                filterCars();
+            });
+        });
+    </script>
+
+</body>
+</html>
